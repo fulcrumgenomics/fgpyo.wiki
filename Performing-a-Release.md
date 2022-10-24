@@ -12,11 +12,12 @@
 ```
 $ poetry version 0.0.4
 ```
-3. build the package with `$ poetry build`
-4. test run `$ poetry publish --dry-run`
-5. publish with `$ poetry publish`
-6. tag the release, and update release notes on github
-7. bump the minor version in the `pyproject.toml` file, for example to bump from `0.0.4` to `0.0.5-dev`:
+3. commit and tag the release
+4. build the package with `$ poetry build`
+5. test run `$ poetry publish --dry-run`
+6. publish with `$ poetry publish`
+7. update release notes on github
+8. bump the minor version in the `pyproject.toml` file, for example to bump from `0.0.4` to `0.0.5-dev`:
 ```
 $ poetry version 0.0.5-dev
 ```
