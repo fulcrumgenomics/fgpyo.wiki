@@ -12,7 +12,7 @@
 ```
 $ poetry version 0.0.4
 ```
-3. commit and tag the release
+3. commit and tag the release, push to github
 4. build the package with `$ poetry build`
 5. test run `$ poetry publish --dry-run`
 6. publish with `$ poetry publish`
@@ -21,3 +21,4 @@ $ poetry version 0.0.4
 ```
 $ poetry version 0.0.5-dev
 ```
+9. commit and push to github
