@@ -9,8 +9,8 @@
 
 1. Configure the repository `$ poetry config repositories.testpypi https://test.pypi.org/legacy/`
 2. Build the package with `$ poetry build`
-3. Test run `$ poetry publish -r testpypi -u <username> -p <password> --dry-run`
-4. publish with `$ poetry publish -r testpypi -u <username> -p <password>`
+3. Test run `$ poetry publish -r testpypi -u "__token__" -p <token> --dry-run`
+4. publish with `$ poetry publish -r testpypi -u "__token__" -p <token>`
 5. test install with `$ pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple fgpyo`
 
 ### Publishing to PyPi
@@ -23,7 +23,7 @@ $ poetry version 0.0.4
 3. commit and tag the release, push to github
 4. build the package with `$ poetry build`
 5. test run `$ poetry publish --dry-run`
-6. publish with `$ poetry publish -u <username> -p <password>`
+6. publish with `$ poetry publish -u "__token__" -p <token>`
 7. update release notes on github
 8. bump the minor version in the `pyproject.toml` file, for example to bump from `0.0.4` to `0.0.5-dev`:
 ```
